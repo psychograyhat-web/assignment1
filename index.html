@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Wave Technologies | Cyber Security Excellence</title>
+    <meta name="description" content="Secure Wave Technologies Pvt. Ltd. provides top-tier cyber security services and professional courses including CEH, VAPT, WAPT, and SOC training.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="scanlines"></div>
+
+    <header>
+        <nav id="main-nav">
+            <div class="logo">
+                <span class="glitch" data-text="SECURE WAVE">SECURE WAVE</span>
+                <span class="tech">TECH</span>
+            </div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#contact" class="btn btn-primary">Secure Now</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="reveal-text">Defending Your <span class="highlight">Digital Frontier</span></h1>
+                <p class="reveal-text delay-1">Empowering businesses and individuals with cutting-edge cyber security solutions and industry-leading certifications.</p>
+                <div class="hero-btns reveal-text delay-2">
+                    <a href="#services" class="btn btn-outline">Our Services</a>
+                    <a href="#courses" class="btn btn-glow">View Courses</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="cyber-circle"></div>
+                <div class="data-streams"></div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="container">
+                <h2 class="section-title">Security Services</h2>
+                <div class="grid services-grid">
+                    <div class="card glass-card reveal" id="service-vapt">
+                        <div class="card-icon">🛡️</div>
+                        <h3>VAPT</h3>
+                        <p>Vulnerability Assessment and Penetration Testing to identify and mitigate risks before attackers do.</p>
+                    </div>
+                    <div class="card glass-card reveal" id="service-wapt">
+                        <div class="card-icon">🌐</div>
+                        <h3>WAPT</h3>
+                        <p>Web Application Penetration Testing focused on securing your web presence and APIs.</p>
+                    </div>
+                    <div class="card glass-card reveal" id="service-soc">
+                        <div class="card-icon">👁️</div>
+                        <h3>SOC Operations</h3>
+                        <p>24/7 Security Operations Center monitoring to detect and respond to threats in real-time.</p>
+                    </div>
+                    <div class="card glass-card reveal" id="service-consulting">
+                        <div class="card-icon">💼</div>
+                        <h3>Cyber Consulting</h3>
+                        <p>Strategic security consulting to build a resilient security posture for your enterprise.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="section alt-bg">
+            <div class="container">
+                <h2 class="section-title">Certification Courses</h2>
+                <div class="grid courses-grid">
+                    <div class="card course-card reveal" id="course-ceh">
+                        <div class="course-tag">Most Popular</div>
+                        <h3>CEH (v12)</h3>
+                        <p>Certified Ethical Hacker - Master the art of hacking to beat the hackers.</p>
+                        <ul class="features">
+                            <li>Practical Labs</li>
+                            <li>Global Certification</li>
+                            <li>Placement Support</li>
+                        </ul>
+                        <button class="btn btn-sm btn-outline open-modal" data-course="CEH">Enroll Now</button>
+                    </div>
+                    <div class="card course-card reveal" id="course-vapt-cert">
+                        <h3>VAPT Mastery</h3>
+                        <p>Advanced Penetration Testing course covering Network, Cloud, and Wireless security.</p>
+                        <ul class="features">
+                            <li>Real-world Scenarios</li>
+                            <li>Bug Bounty Training</li>
+                            <li>Advanced Tools</li>
+                        </ul>
+                        <button class="btn btn-sm btn-outline open-modal" data-course="VAPT">Enroll Now</button>
+                    </div>
+                    <div class="card course-card reveal" id="course-soc-cert">
+                        <h3>SOC Analyst</h3>
+                        <p>Become a professional SOC analyst with hands-on SIEM and EDR training.</p>
+                        <ul class="features">
+                            <li>Log Analysis</li>
+                            <li>Incident Response</li>
+                            <li>Threat Hunting</li>
+                        </ul>
+                        <button class="btn btn-sm btn-outline open-modal" data-course="SOC">Enroll Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info reveal">
+                        <h2 class="section-title left">Get In Touch</h2>
+                        <p>Have a query about our services or courses? Our security experts are ready to help you.</p>
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <span class="icon">📍</span>
+                                <span>Headquarters, Secure Wave Tech</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="icon">📧</span>
+                                <span>info@securewavetech.com</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-container glass-card reveal">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="4" required placeholder="How can we help?"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                        </form>
+                        <div id="form-status" class="hidden"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <span class="glitch" data-text="SECURE WAVE">SECURE WAVE</span>
+                    </div>
+                    <p>Secure Wave Technologies Pvt. Ltd. is a leader in cyber defense and education.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">Li</a>
+                        <a href="#" class="social-icon">Tw</a>
+                        <a href="#" class="social-icon">Ig</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Secure Wave Technologies Pvt. Ltd. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enrollment Modal -->
+    <div id="enroll-modal" class="modal hidden">
+        <div class="modal-content glass-card">
+            <span class="close-modal">&times;</span>
+            <h3>Course Enrollment</h3>
+            <p>You are enrolling for: <span id="selected-course" class="highlight"></span></p>
+            <form id="enroll-form">
+                <input type="hidden" id="course-name">
+                <div class="form-group">
+                    <input type="text" id="enroll-name" required placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <input type="email" id="enroll-email" required placeholder="Your Email">
+                </div>
+                <button type="submit" class="btn btn-glow">Submit Registration</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
